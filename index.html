@@ -1033,7 +1033,7 @@ function renderInfo(d){
     ?'Ready to ship. Ask about another size or metal.'
     :'Materials, sizes and stones are all adaptable.';
   const lead=document.getElementById('mlead');
-  if(lead)lead.innerHTML=(!inStock&&ptype==='ring')?'<div class="ml-i"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Made-to-order rings take 10–20 days to make.</span></div><div class="ml-i"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg><span>Made-to-order rings cannot be returned.</span></div>':'';
+  if(lead)lead.innerHTML=(!inStock&&ptype==='ring')?'<div class="ml-i"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Made-to-order rings take 10–20 days to make.</span></div><div class="ml-i"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg><span>Made-to-order rings cannot be returned or changed once design is agreed.</span></div>':'';
   const sold=document.querySelector('#mi .msold');
   if(sold){sold.className='msold'+(inStock?' instock':'');sold.textContent=inStock?'Ready to ship':'Made to order';}
 }
